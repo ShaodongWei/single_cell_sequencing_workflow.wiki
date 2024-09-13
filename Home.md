@@ -19,7 +19,7 @@ git clone https://github.com/username/single_cell_sequencing_workflow.git
 cd single_cell_sequencing_workflow
 ```
 
-I recommend you to prepare all input files at the same working directory as where the snakefile, functions.sh and config.yaml are located. Otherwise, you have to use the following extra parameter to bind files or directory to the singularity environment, in order to run the pipeline. 
-```--singularity-args "--bind /path/to/directry_or_fie" ```
+I recommend you to prepare all input files at the same working directory as where the snakefile, functions.sh and config.yaml are located. Otherwise, you have to use the extra parameter ```--singularity-args "--bind /path/to/directry1_or_fie1,/path/to/file2_or_directory2" ``` to bind files or directories to the singularity environment, in order to run the pipeline. 
+
 
 
