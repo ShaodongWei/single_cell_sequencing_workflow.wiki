@@ -1,6 +1,6 @@
 # Snakemake Single-Cell Sequencing Workflow
 ## Overview
-This pipeline is designed to preprocess single-cell sequencing data by handling file renaming, demultiplexing, pruning based on read thresholds, calculating demultiplexed read percentages, quality control, mapping reads to a reference, and analyzing depth coverage.
+This pipeline is designed to preprocess single-cell sequencing data by handling demultiplexing, pruning based on read thresholds, calculating demultiplexed read percentages, quality control, mapping reads to a reference, and analyzing depth coverage.
 
 # Getting Started
 ## Prerequisites
