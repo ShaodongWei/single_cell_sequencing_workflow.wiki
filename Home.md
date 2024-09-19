@@ -20,20 +20,28 @@ cd single_cell_sequencing_workflow
 ```
 ## 2. Set up the configuration file 
 
-functions: "/path/to/functions.sh"
-fastq1: "/path/to/data/KP_R1.fastq" #specify input files 
-fastq2: "/path/to/data/KP_R2.fastq" 
-output_directory: "/path/to/snakemake/output4" 
-barcode1: "/path/to/snakemake/barcode/barcode3.fa"
-barcode2: "/path/to/snakemake/barcode/barcode2.fa"
-barcode3: "/path/to/snakemake/barcode/barcode1.fa"
-primer: "/path/to/snakemake/primer/primer.fa"
-reference: "/path/to/snakemake/reference_plas/KP_fa" # the sample name has to be "_" separated. 
+```functions: "/path/to/functions.sh" # functions for analysis 
 
-# threads to use, better to be same as the specified in snakemake 
+fastq1: "/path/to/data/KP_R1.fastq" #input fastq files 
+
+fastq2: "/path/to/data/KP_R2.fastq" #input fastq files
+
+output_directory: "/path/to/snakemake/output" #directory where results will be saved  
+
+barcode1: "/path/to/snakemake/barcode/barcode3.fa" #barcode files, here our program is designed to process 3 tandem barcodes, and the barcode is on the R2 fastq file. 
+
+barcode2: "/path/to/snakemake/barcode/barcode2.fa"
+
+barcode3: "/path/to/snakemake/barcode/barcode1.fa"
+
+primer: "/path/to/snakemake/primer/primer.fa" #primer file
+
+reference: "/path/to/snakemake/reference_plas/KP_fa" # reference genome where the reads will be mapped against to calculate depth, coverage. Reference name has to be "_" separated. 
+
+# threads to use, better to be same as the specified in snakemake --cores <threads>
 threads: 4
 
-# prune samples based on reads 
+# prune samples based on R1+R2 reads 
 min_reads: 10
 max_reads: 
 
@@ -43,19 +51,19 @@ cutadapt_overlap_minlength: 8
 
 # trimmomatic average quality with the sliding windows
 trimmomatic_quality : 15
-
+```
 
 
 
 ## 3. Run the snakemake
 
-### run the entire pipeline 
-snakemake --cores <threads> --use-conda  # conda will install dependencies into isolated environment for each step 
+### Run the entire pipeline 
+snakemake --cores <threads> --use-conda  # conda will install dependencies into isolated environment for each step. All steps will be executed sequentially. 
 
-### run a specific step 
+### Run a specific step 
 snakemake list # to show steps
 
-snakemake <step> --cores <threads> --use-conda #
+snakemake step_name --cores <threads> --use-conda #
 
 
 
