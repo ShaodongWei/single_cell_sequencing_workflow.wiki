@@ -60,7 +60,7 @@ trimmomatic_quality : 15
 conda config --set channel_priority flexible # set channel priority to be flexible for conda
 
 ### Run the entire pipeline 
-snakemake --cores <threads> --use-conda  # conda will install dependencies into isolated environment for each step. All steps will be executed sequentially. 
+snakemake --cores threads_number --use-conda  # conda will install dependencies into isolated environment for each step. All steps will be executed sequentially. 
 
 ### Run a specific step 
 snakemake --list # to show steps
