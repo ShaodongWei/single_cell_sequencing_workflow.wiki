@@ -63,9 +63,9 @@ conda config --set channel_priority flexible # set channel priority to be flexib
 snakemake --cores <threads> --use-conda  # conda will install dependencies into isolated environment for each step. All steps will be executed sequentially. 
 
 ### Run a specific step 
-snakemake list # to show steps
+snakemake --list # to show steps
 
-snakemake step_name --cores <threads> --use-conda
+snakemake step_name --cores threads_number --use-conda
 
 
 
