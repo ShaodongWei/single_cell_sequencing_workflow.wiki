@@ -20,6 +20,33 @@ cd single_cell_sequencing_workflow
 ```
 ## 2. Set up the configuration file 
 
+functions: "/path/to/functions.sh"
+fastq1: "/path/to/data/KP_R1.fastq" #specify input files 
+fastq2: "/path/to/data/KP_R2.fastq" 
+output_directory: "/path/to/snakemake/output4" 
+barcode1: "/path/to/snakemake/barcode/barcode3.fa"
+barcode2: "/path/to/snakemake/barcode/barcode2.fa"
+barcode3: "/path/to/snakemake/barcode/barcode1.fa"
+primer: "/path/to/snakemake/primer/primer.fa"
+reference: "/path/to/snakemake/reference_plas/KP_fa" # the sample name has to be "_" separated. 
+
+# threads to use, better to be same as the specified in snakemake 
+threads: 4
+
+# prune samples based on reads 
+min_reads: 10
+max_reads: 
+
+# cutadapt 
+cutadapt_error_rate: 0.125
+cutadapt_overlap_minlength: 8
+
+# trimmomatic average quality with the sliding windows
+trimmomatic_quality : 15
+
+
+
+
 ## 3. Run the snakemake
 
 ### run the entire pipeline 
