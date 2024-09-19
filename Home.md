@@ -8,7 +8,7 @@ This pipeline is designed to preprocess single-cell sequencing data by handling 
 
 Snakemake: [Installation guide](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html) 
 
-Singularity: Required to run the containerized tools using Docker images. [Installation guide](https://docs.sylabs.io/guides/3.0/user-guide/installation.html). 
+conda: installation guide (https://conda.io/projects/conda/en/latest/user-guide/install/index.html) 
 
 # How to Use the Pipeline
 ## 1. Clone the Repository
@@ -18,8 +18,18 @@ First, clone the repository containing the Snakemake pipeline to your local mach
 git clone https://github.com/username/single_cell_sequencing_workflow.git
 cd single_cell_sequencing_workflow
 ```
+## 2. Set up the configuration file 
 
-I recommend you to prepare all input files at the same working directory as where the snakefile, functions.sh and config.yaml are located. Otherwise, you have to use the extra parameter ```--singularity-args "--bind /path/to/directry1_or_fie1,/path/to/file2_or_directory2" ``` to bind files or directories to the singularity environment, in order to run the pipeline. 
+## 3. Run the snakemake
+
+### run the entire pipeline 
+snakemake --cores <threads> --use-conda  # conda will install dependencies into isolated environment for each step 
+
+### run a specific step 
+snakemake list # to show steps
+
+snakemake <step> --cores <threads> --use-conda #
+
 
 
 
