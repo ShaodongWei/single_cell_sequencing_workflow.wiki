@@ -63,7 +63,7 @@ snakemake --cores <threads> --use-conda  # conda will install dependencies into 
 ### Run a specific step 
 snakemake list # to show steps
 
-snakemake step_name --cores <threads> --use-conda #
+snakemake step_name --cores <threads> --use-conda
 
 
 
