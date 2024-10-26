@@ -16,7 +16,7 @@ First, clone the repository containing the Snakemake pipeline to your local mach
 
 ```bash
 git clone https://github.com/ShaodongWei/single_cell_sequencing_workflow.git
-cd single_cell_sequencing_workflow
+
 ```
 ## 2. Set up the configuration file 
 
