@@ -53,8 +53,6 @@ cutadapt_overlap_minlength: 8
 trimmomatic_quality : 15
 ```
 
-
-
 ## 3. Run the pipeline using snakemake
 
 conda config --set channel_priority flexible # set channel priority to be flexible for conda
@@ -68,8 +66,7 @@ snakemake --list # to show steps
 snakemake step_name --cores threads_number --use-conda
 
 ### Dru run 
-#### you can use dryrun to check which steps will be run
-snakemake --cores threads_number --use-conda --dryrun
+snakemake --cores threads_number --use-conda --dryrun # you can use dryrun to check which steps will be run
 
 ## 4. Steps in the workflow 
 ### Step 1, demultiplexing
