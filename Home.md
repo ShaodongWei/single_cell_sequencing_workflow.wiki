@@ -20,26 +20,26 @@ git clone https://github.com/ShaodongWei/single_cell_sequencing_workflow.git
 ```
 ## 2. Set up the configuration file 
 
-```functions: "/path/to/functions.sh" # functions for analysis 
+```
 
-fastq1: "/path/to/data/KP_R1.fastq" #input fastq files 
+fastq1: "/path/to/file_R1.fastq" #input fastq R1 files 
 
-fastq2: "/path/to/data/KP_R2.fastq" #input fastq files
+fastq2: "/path/to/file_R2.fastq" #input fastq R2 files
 
-output_directory: "/path/to/snakemake/output" #directory where results will be saved  
+output_directory: "/path/to/output" #directory where results will be saved  
 
-barcode1: "/path/to/snakemake/barcode/barcode3.fa" #barcode files, here our program is designed to process 3 tandem barcodes, and the barcode is on the R2 fastq file. 
+barcode1: "/path/to/barcode1.fa"  # here we assume the barcode is 3 tandem barcodes. 
 
-barcode2: "/path/to/snakemake/barcode/barcode2.fa"
+barcode2: "/path/to/barcode2.fa"
 
-barcode3: "/path/to/snakemake/barcode/barcode1.fa"
+barcode3: "/path/to/barcode3.fa"
 
-primer: "/path/to/snakemake/primer/primer.fa" #primer file
+primer: "/path/to/primer.fa" #primer file
 
-reference: "/path/to/snakemake/reference_plas/KP_fa" # reference genome where the reads will be mapped against to calculate depth, coverage. Reference name has to be "_" separated. 
+reference: "/path/to/file_fa" # reference genome where the reads will be mapped against to calculate depth, coverage. Reference name has to be "_" separated. 
 
 # threads to use, better to be same as the specified in snakemake --cores <threads>
-threads: 4
+threads: 40
 
 # prune samples based on R1+R2 reads 
 min_reads: 10
