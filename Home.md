@@ -54,20 +54,22 @@ trimmomatic_quality : 15
 ```
 
 ## 3. Run the pipeline using snakemake
-
-conda config --set channel_priority flexible # set channel priority to be flexible for conda
-
+```
+conda config --set channel_priority flexible # Set channel priority to be flexible for conda
+```
 ### Run the entire pipeline 
-snakemake --cores threads_number --use-conda  # conda will install dependencies into isolated environment for each step. All steps will be executed sequentially. 
+```
+snakemake --cores threads_number --use-conda # Conda will install dependencies automatically. All steps will be executed sequentially. 
+```
 
 ### Run a specific step 
-snakemake --list # to show steps
+```
+snakemake --list # show all steps
 
-snakemake step_name --cores threads_number --use-conda
+snakemake step_name --cores threads_number --use-conda # Run a specific step 
 
-### Dry run 
-snakemake --cores threads_number --use-conda --dryrun # you can use dryrun to check which steps will be run
-
+snakemake --cores threads_number --use-conda --dryrun # using dryrun to check what steps will be executed
+```
 ## 4. Steps in the workflow 
 ### Step 1, demultiplexing
 This step is to demultiplex your single raw fastq files into barcoded single cell files that each file ideally represents a single droplet. You have to use 3 tandem barcode files that are allocated on the R2 file. The workflow can easily be modified to support the condition that barcode are on the R1 file or both. 
