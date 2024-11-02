@@ -101,7 +101,7 @@ This step first calculates depth for each position in the contigs from the refer
 ```
 snakemake depth_coverage --cores threads_number --use-conda
 ```
-## 5. Troubleshotting
+## 5. Troubleshooting
 
 ### 5.1 Directory locked
 This normally happens when you run snakemake multiple times, you can unlock it by deleting the lock files 
