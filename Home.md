@@ -109,9 +109,9 @@ This normally happens when you run snakemake multiple times, you can unlock it b
 rm .snakemake/locks
 ```
 ### 5.2 Run a specific step, without dependency steps
-Use touch to update the timestamp of the .done file for the quality_control rule to make Snakemake think it’s up-to-date
+For example, if you want to run mapping specifically, without running all previous steps, you can use touch to update the timestamp of the .done file for the previous step which is quality_control rule to let Snakemake think it’s up-to-date and previous step has been done. 
 ```
-
+touch output/trimmomatic/.quality_control.done
 ```
 
 
