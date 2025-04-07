@@ -8,7 +8,7 @@ This pipeline is designed to preprocess single-cell sequencing data by handling 
 
 Snakemake: [Installation guide](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html) 
 
-conda: installation guide (https://conda.io/projects/conda/en/latest/user-guide/install/index.html) 
+conda: [installation guide](https://conda.io/projects/conda/en/latest/user-guide/install/index.html) 
 
 # How to Use the Pipeline
 ## 1. Clone the Repository
